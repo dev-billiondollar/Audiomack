@@ -556,7 +556,6 @@ color: rgb(255, 255, 255);
   .footer-h6 {
     /* flex-direction: column; */
     padding-left: 20px;
-    border: 3px solid blue;
     width: 85%;
     margin: auto;
   }
@@ -733,7 +732,7 @@ color: rgb(255, 255, 255);
   }
 }
 
-/* =================== FOOTER TEXT =================== */
+/* =================== footer-all TEXT =================== */
 @media (max-width: 768px) {
   .footer-info h6,
   .footer-h6 h6 {

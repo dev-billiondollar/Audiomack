@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SECOND PAGE</title>
+  <link rel="stylesheet" href="../css/index.css">
   <link rel="stylesheet" href="../css/secondpage.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="shortcut icon" href="../multimedia/download (2).svg" type="image/x-icon">
@@ -14,111 +15,89 @@
 
 <body class="body1">
   <header class="header">
-    <div class="container-fluid">
-      <div class="d-flex align-items-center justify-content-between">
-
-
-        <div class="d-flex align-items-center">
-          <a href="#" class="brand">
-            <img class="logo" src="../multimedia/download (2).svg" alt="Audiomack">
+    <div class="container">
+      <div class="header-content">
+        <div class="left-section">
+          <a href="../index.html" class="brand">
+            <img src="../multimedia/download (2).svg" alt="">
           </a>
-          <a href="#" class="getplus d-none d-md-flex">Get Plus +</a>
+          <a href="#" class="getplus">Get Plus +</a>
         </div>
 
-
-        <form class="searchbar">
+        <form class="searchbar" onsubmit="return false;">
           <span class="material-symbols-outlined">search</span>
           <input type="search" placeholder="Search for artists, songs and albums!">
         </form>
 
-
-        <nav class="desktop-nav d-none d-lg-flex align-items-center">
-          <div class="dropdown">
-            <a class="nav-btn " href="#" role="button" data-bs-toggle="dropdown">DISCOVER</a>
-            <ul class="dropdown-menu dropdown-menu-dark">
-              <li><a class="dropdown-item" href="#">Trending Songs</a></li>
-              <li><a class="dropdown-item" href="#">Top Albums</a></li>
-            </ul>
+        <nav class="desktop-nav">
+          <div class="nav-item">
+            <a class="nav-btn" href="#">DISCOVER</a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="#">Trending Songs</a>
+              <a class="dropdown-item" href="#">Top Albums</a>
+            </div>
           </div>
           <a class="nav-btn" href="#">PLAYLISTS</a>
-          <div class="dropdown">
-            <a class="nav-btn " href="#" role="button" data-bs-toggle="dropdown">ORIGINALS</a>
-            <ul class="dropdown-menu dropdown-menu-dark">
-              <li><a class="dropdown-item" href="#">Exclusive Content</a></li>
-            </ul>
+          <div class="nav-item">
+            <a class="nav-btn" href="./html/fifthpage.html" target="_blank">ORIGINALS</a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="#">Exclusive Content</a>
+            </div>
           </div>
         </nav>
 
-
-        <div class="d-flex align-items-center gap-3">
-
-          <button class="mobile-search-btn d-lg-none">
+        <div class="right-section">
+          <button class="mobile-search-btn" aria-label="Search">
             <span class="material-symbols-outlined">search</span>
           </button>
 
-
-
-
-
-          <div class="account-buttons d-none d-md-flex align-items-center">
+          <div class="account-buttons">
             <a href="#" class="account-btn">Create Account</a>
             <a href="#" class="account-btn signin-btn">Sign In</a>
           </div>
 
-          <a href="#" class="upload me-2">
+          <a href="#" class="upload">
             <span class="material-symbols-outlined">upload</span>
-            <span class="d-none d-md-inline">UPLOAD</span>
+            <span>UPLOAD</span>
           </a>
 
-          <button class="navbar-toggler border-0 ms-2" type="button" data-bs-toggle="offcanvas"
-            data-bs-target="#mobileMenu">
-            <span class="material-symbols-outlined text-white">menu</span>
+          <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+            <span class="material-symbols-outlined">menu</span>
           </button>
         </div>
       </div>
     </div>
   </header>
 
-
-  <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="mobileMenu">
-    <div class="offcanvas-header">
-      <h5 class="offcanvas-title">Menu</h5>
-      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  <div class="mobile-menu-overlay" onclick="toggleMenu()"></div>
+  <div class="mobile-menu">
+    <div class="mobile-menu-header">
+      <h3>Menu</h3>
+      <button class="close-menu" onclick="toggleMenu()" aria-label="Close menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
     </div>
-    <div class="offcanvas-body p-0">
-
-      <form class="searchbar m-3">
-        <span class="material-symbols-outlined">search</span>
-        <input type="search" placeholder="Search for artists, songs...">
-      </form>
-
-
-      <a class="mobile-menu-item px-3" href="#">
+    <div class="mobile-menu-items">
+      <a href="#" class="mobile-menu-item">
         <span class="material-symbols-outlined">explore</span>
         DISCOVER
       </a>
-      <a class="mobile-menu-item px-3" href="#">
+      <a href="#" class="mobile-menu-item">
         <span class="material-symbols-outlined">queue_music</span>
         PLAYLISTS
       </a>
-      <a class="mobile-menu-item px-3" href="#">
-        <span class="material-symbols-outlined">stars</span>
+      <a href="./html/fifthpage.html" class="mobile-menu-item">
+        <span class="material-symbols-outlined">star</span>
         ORIGINALS
       </a>
-      <a class="mobile-menu-item px-3" href="#">
-        <span class="material-symbols-outlined">upload</span>
-        UPLOADS
+      <a href="#" class="mobile-menu-item">
+        <span class="material-symbols-outlined">person_add</span>
+        Create Account
       </a>
-      <a class="mobile-menu-item px-3" href="#">
-        <span class="material-symbols-outlined">workspace_premium</span>
-        Get Plus +
+      <a href="#" class="mobile-menu-item">
+        <span class="material-symbols-outlined">login</span>
+        Sign In
       </a>
-
-
-      <div class="mobile-account-section px-3">
-        <a href="#" class="account-btn d-block text-center mb-2">Create Account</a>
-        <a href="#" class="signin-btn d-block text-center">Sign In</a>
-      </div>
     </div>
   </div>
   <section>
@@ -221,10 +200,10 @@
       </div>
       <br>
       <div class="footer-info">
-        <h6><a href=""><b>ABOUT</b></a></h6>
+        <h6><a href="./secondpage.html"><b>ABOUT</b></a></h6>
         <h6><a href=""><b>HELP</b></a></h6>
         <h6><a href=""><b>BUSINESS INQUIRIES</b></a></h6>
-        <h6><a href=""><b>STYLEGUIDE</b></a></h6>
+        <h6><a href="./thirdpage.html"><b>STYLEGUIDE</b></a></h6>
         <h6><a href=""><b>CREATOR APP</b></a></h6>
       </div>
       <br>
@@ -243,7 +222,7 @@
           <b>Privacy Policy</b>
         </h6>
         <h6>
-          <b>Terms of Service</b>
+          <a href="./forthpage.html" style="color: whitesmoke; text-decoration: none;"><b>Terms of Service</b></a>
         </h6>
         <h6><b>Report a Vulnerability</b></h6>
         <h6><b>Do not sell my info</b></h6>
@@ -251,9 +230,43 @@
       </div>
       <br>
       <p style="text-align: center;">© 2025 Audiomack - All Rights Reserved</p>
-      <h5 style="text-align: center;color: greenyellow;"><b>First Project by Abdulrasheed Ayomide</b></h5>
+      <marquee behavior="" direction="">
+        <h5 style="text-align: center;color: greenyellow;"><b>First Project by Abdulrasheed Ayomide</b></h5>
+      </marquee>
     </div>
   </footer>
 </body>
+<script>
+  function toggleMenu() {
+    const menu = document.querySelector('.mobile-menu');
+    const overlay = document.querySelector('.mobile-menu-overlay');
+    menu.classList.toggle('active');
+    overlay.classList.toggle('active');
+  }
+  const container = document.querySelector('.card-container');
+
+  function scrollCards(direction) {
+    const cardWidth = 200 + 15; // card width + gap
+    const scrollAmount = cardWidth * 4; // scroll 4 cards at once
+    container.scrollBy({
+      left: direction * scrollAmount,
+      behavior: 'smooth'
+    });
+  } p
+  let currentSong = null;
+
+  function playSong(id) {
+    // Stop the current song if playing
+    if (currentSong && !currentSong.paused) {
+      currentSong.pause();
+      currentSong.currentTime = 0;
+    }
+
+    // Play new song
+    currentSong = document.getElementById(id);
+    currentSong.play();
+  }
+
+</script>
 
 </html>
